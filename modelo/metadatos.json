@@ -1,0 +1,75 @@
+{
+  "modelo": "Gradient Boosting",
+  "features": [
+    "total",
+    "totalProducts",
+    "totalQuantity",
+    "avg_item_price",
+    "items_per_product",
+    "discount_ratio",
+    "max_price",
+    "max_qty",
+    "max_disc",
+    "n_categories",
+    "risk_units",
+    "risk_share"
+  ],
+  "umbral": 0.2,
+  "n_carritos": 208,
+  "proporcion_sospechosos": 0.47596153846153844,
+  "exactitud_maxima_teorica": 0.9059192784198373,
+  "cv": {
+    "Regresión Logística": {
+      "accuracy": 0.846,
+      "precision": 0.864,
+      "recall": 0.81,
+      "f1": 0.832,
+      "roc_auc": 0.92
+    },
+    "Random Forest": {
+      "accuracy": 0.904,
+      "precision": 0.87,
+      "recall": 0.946,
+      "f1": 0.904,
+      "roc_auc": 0.956
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.885,
+      "precision": 0.886,
+      "recall": 0.879,
+      "f1": 0.878,
+      "roc_auc": 0.968
+    }
+  },
+  "test": {
+    "Exactitud": 0.827,
+    "Precisión": 0.767,
+    "Recall": 0.92,
+    "F2": 0.885
+  },
+  "test_roc_auc": 0.9422222222222223,
+  "matriz_confusion_test": [
+    [
+      20,
+      7
+    ],
+    [
+      2,
+      23
+    ]
+  ],
+  "importancias": {
+    "risk_units": 0.0774,
+    "total": 0.0152,
+    "n_categories": 0.0145,
+    "items_per_product": 0.0137,
+    "risk_share": 0.013,
+    "max_price": 0.0107,
+    "max_disc": 0.0063,
+    "totalQuantity": 0.0006,
+    "totalProducts": 0.0,
+    "max_qty": 0.0,
+    "discount_ratio": -0.002,
+    "avg_item_price": -0.0021
+  }
+}
