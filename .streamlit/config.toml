@@ -1,0 +1,53 @@
+# Tema pastel de Dummy Fraud Control
+[theme]
+base = "light"
+primaryColor = "#A98BEA"              # lavanda
+backgroundColor = "#FFF9F7"           # crema rosado
+secondaryBackgroundColor = "#F5EEFF"  # lavanda muy clara
+textColor = "#4B4458"                 # gris ciruela
+borderColor = "#EADFF7"
+linkColor = "#9A7BE0"
+font = "Nunito:https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap"
+headingFont = "Quicksand:https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap"
+headingFontWeights = [700, 700, 600, 600, 600, 600]
+baseRadius = "16px"
+metricValueFontSize = "1.55rem"
+metricValueFontWeight = 700
+buttonRadius = "999px"
+showWidgetBorder = true
+dataframeBorderColor = "#EADFF7"
+dataframeHeaderBackgroundColor = "#F5EEFF"
+dataframeHeaderTextColor = "#6E5A9E"
+
+# Colores de los avisos (st.success, st.warning, st.error, st.info) en versión pastel
+redColor = "#E8829A"
+redBackgroundColor = "#FFE6EC"
+redTextColor = "#B8516B"
+orangeColor = "#F2B077"
+orangeBackgroundColor = "#FFF0E0"
+orangeTextColor = "#B0703A"
+yellowColor = "#EFCF6B"
+yellowBackgroundColor = "#FFF8DC"
+yellowTextColor = "#9C7F22"
+greenColor = "#7FCFAB"
+greenBackgroundColor = "#E3F7EE"
+greenTextColor = "#3E8A69"
+blueColor = "#8DB8EE"
+blueBackgroundColor = "#E6F1FF"
+blueTextColor = "#4A73A8"
+violetColor = "#A98BEA"
+violetBackgroundColor = "#F1EAFF"
+violetTextColor = "#7356BF"
+
+chartCategoricalColors = ["#B9A2F0", "#F7A9C4", "#8FD5B6", "#FFC89A", "#9CC9F5", "#F6DE8D"]
+
+[theme.sidebar]
+backgroundColor = "#F3EAFE"
+secondaryBackgroundColor = "#FFFFFF"
+borderColor = "#E4D6F7"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
